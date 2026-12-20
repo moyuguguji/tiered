@@ -1,0 +1,92 @@
+{
+    "definitions": [
+        {
+            "index": 1,
+            "startColor": "#BABABA",
+            "endColor": "#565656",
+            "selectors": [
+                "&Tiered={Tier:\"tiered:common\"}",
+                "&Tiered={Tier:\"tiered:corrodet\"}",
+                "&Tiered={Tier:\"tiered:battered\"}",
+                "&Tiered={Tier:\"tiered:dull\"}"
+            ]
+        },
+        {
+            "index": 2,
+            "startColor": "#3FC43A",
+            "endColor": "#133F2A",
+            "selectors": [
+                "&Tiered={Tier:\"tiered:uncommon\"}",
+                "&Tiered={Tier:\"tiered:light\"}",
+                "&Tiered={Tier:\"tiered:hunting\"}"
+            ]
+        },
+        {
+            "index": 3,
+            "startColor": "#163F54",
+            "endColor": "#163F54",
+            "selectors": [
+                "&Tiered={Tier:\"tiered:rare\"}",
+                "&Tiered={Tier:\"tiered:dawnguard\"}",
+                "&Tiered={Tier:\"tiered:longshot\"}"
+            ]
+        },
+        {
+            "index": 4,
+            "startColor": "#380F54",
+            "endColor": "#380F54",
+            "selectors": [
+                "&Tiered={Tier:\"tiered:epic\"}",
+                "&Tiered={Tier:\"tiered:mercy\"}",
+                "&Tiered={Tier:\"tiered:revenant\"}",
+                "&Tiered={Tier:\"tiered:extended\"}"
+            ]
+        },
+        {
+            "index": 5,
+            "startColor": "#6D3C24",
+            "endColor": "#6D3C24",
+            "selectors": [
+                "&Tiered={Tier:\"tiered:legendary\"}",
+                "&Tiered={Tier:\"tiered:guardian\"}"
+            ]
+        },
+        {
+            "index": 6,
+            "startColor": "#5C4C2D",
+            "endColor": "#5C4C2D",
+            "selectors": [
+                "&Tiered={Tier:\"tiered:unique\"}"
+            ]
+        },
+        {
+            "index": 7,
+            "startColor": "#1C265E",
+            "endColor": "#1C265E",
+            "selectors": [
+                "&Tiered={Tier:\"tiered:lucky\"}",
+                "&Tiered={Tier:\"tiered:unlucky\"}"
+            ]
+        },
+        {
+            "index": 14,
+            "startColor": "#100110",
+            "endColor": "#100110",
+            "selectors": [
+                "%Pois1x's"
+            ]
+        },
+        {
+            "index": 9,
+            "startColor": "#A591B6",
+            "endColor": "#A591B6",
+            "selectors": []
+        },
+        {
+            "index": 10,
+            "startColor": "#FFFADB",
+            "endColor": "#FFDFAD",
+            "selectors": []
+        }
+    ]
+}

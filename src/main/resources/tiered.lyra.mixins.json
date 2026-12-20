@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "draylar.tiered.compat.lyra.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "draylar.tiered.compat.lyra.LyraMixinPlugin",
+  "mixins": [
+    "SummonerWeaponItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

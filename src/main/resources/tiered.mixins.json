@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "draylar.tiered.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemStackNameMixin",
+    "LivingEntityHealthMixin",
+    "MerchantMenuMixin",
+    "MerchantResultSlotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
